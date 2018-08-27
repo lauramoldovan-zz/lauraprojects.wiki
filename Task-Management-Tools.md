@@ -8,3 +8,5 @@ Considerations:
 - Unicorn projects is here to stay
 
 Unicorn page: https://unicorn.shopify.io/projects/2907 
+
+Due date: Nov 30
